@@ -1,19 +1,43 @@
-# Portafolio de Arquitectura de Software (Next.js 16 + Supabase)
+# Portafolio de Raúl Elías
 
-Aplicación web moderna construida con **Next.js 16+ (App Router)** y **Supabase** como backend serverless, diseñada para demostrar el consumo de datos en React Server Components, enrutamiento dinámico y políticas de seguridad a nivel de fila (RLS).
+Portafolio personal para presentar proyectos de desarrollo Full Stack y diseño UI/UX. Está construido con Next.js App Router y contiene una selección curada de repositorios públicos de [TonyE24](https://github.com/TonyE24).
 
-## Características Principales
+## Proyectos destacados
 
-- **App Router & Server Components:** Renderizado en el servidor para consultas directas a PostgreSQL con cero sobrecarga de JavaScript innecesario en el cliente.
-- **Rutas Dinámicas:**
-  - `/proyectos/[slug]`: Vista detallada de cada proyecto y su arquitectura.
-  - `/categorias/[slug]`: Filtrado dinámico por dominio tecnológico.
-- **Resiliencia UI:** Implementación de `loading.tsx` (skeletons), `error.tsx` (Error Boundaries) y `not-found.tsx`.
-- **Seguridad:** Row Level Security (RLS) habilitado en Supabase con políticas de lectura pública controlada.
+- **MarkIntelligence:** plataforma de inteligencia de mercado; React, TypeScript, Laravel y MySQL. [Demo](https://mark-intelligence.vercel.app/login)
+- **Clima Claro:** aplicación meteorológica con Next.js, TypeScript y Open-Meteo. [Demo](https://clima-app-jet.vercel.app/)
+- **EuroSoccer:** sistema de reserva de canchas con API, aplicación móvil y proyecto web en .NET.
+- **API para tienda online:** API REST con Laravel, JWT, Stripe de prueba y Swagger.
+- **HomeHorizon:** experiencia inmobiliaria con enfoque UI/UX.
+- **Descubre El Salvador:** sitio responsive de destinos, gastronomía y cultura salvadoreña.
 
-## Instalación Local
+## Tecnologías de este portafolio
 
-1. Clonar el repositorio:
-   ```bash
-   git clone [https://github.com/TonyE24/nombre-de-tu-repo.git](https://github.com/TonyE24/nombre-de-tu-repo.git)
-   cd nombre-de-tu-repo
+- Next.js 16 y React 19
+- TypeScript
+- Tailwind CSS 4 y CSS
+- Lucide React
+
+## Ejecutar localmente
+
+Requiere Node.js 20.9 o posterior.
+
+```bash
+npm ci
+npm run dev
+```
+
+Abre [http://localhost:3000](http://localhost:3000).
+
+```bash
+npm run lint
+npm run build
+```
+
+Los proyectos se describen en `src/lib/projects.ts`; allí puedes actualizar sus enlaces, descripciones y tecnologías.
+
+## Contacto
+
+- GitHub: [github.com/TonyE24](https://github.com/TonyE24)
+- LinkedIn: [linkedin.com/in/rauldevcode](https://www.linkedin.com/in/rauldevcode/)
+- Email: [raelias1997@gmail.com](mailto:raelias1997@gmail.com)
